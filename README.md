@@ -1,4 +1,4 @@
-# The Managger
+# The Manager
 
 ## Coding Helper
 
